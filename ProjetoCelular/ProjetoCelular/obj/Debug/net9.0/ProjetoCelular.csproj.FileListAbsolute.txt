@@ -1,0 +1,14 @@
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Desafio Projeto Celular DIO\ProjetoCelular\ProjetoCelular\bin\Debug\net9.0\ProjetoCelular.exe
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Desafio Projeto Celular DIO\ProjetoCelular\ProjetoCelular\bin\Debug\net9.0\ProjetoCelular.deps.json
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Desafio Projeto Celular DIO\ProjetoCelular\ProjetoCelular\bin\Debug\net9.0\ProjetoCelular.runtimeconfig.json
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Desafio Projeto Celular DIO\ProjetoCelular\ProjetoCelular\bin\Debug\net9.0\ProjetoCelular.dll
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Desafio Projeto Celular DIO\ProjetoCelular\ProjetoCelular\bin\Debug\net9.0\ProjetoCelular.pdb
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Desafio Projeto Celular DIO\ProjetoCelular\ProjetoCelular\obj\Debug\net9.0\ProjetoCelular.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Desafio Projeto Celular DIO\ProjetoCelular\ProjetoCelular\obj\Debug\net9.0\ProjetoCelular.AssemblyInfoInputs.cache
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Desafio Projeto Celular DIO\ProjetoCelular\ProjetoCelular\obj\Debug\net9.0\ProjetoCelular.AssemblyInfo.cs
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Desafio Projeto Celular DIO\ProjetoCelular\ProjetoCelular\obj\Debug\net9.0\ProjetoCelular.csproj.CoreCompileInputs.cache
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Desafio Projeto Celular DIO\ProjetoCelular\ProjetoCelular\obj\Debug\net9.0\ProjetoCelular.dll
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Desafio Projeto Celular DIO\ProjetoCelular\ProjetoCelular\obj\Debug\net9.0\refint\ProjetoCelular.dll
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Desafio Projeto Celular DIO\ProjetoCelular\ProjetoCelular\obj\Debug\net9.0\ProjetoCelular.pdb
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Desafio Projeto Celular DIO\ProjetoCelular\ProjetoCelular\obj\Debug\net9.0\ProjetoCelular.genruntimeconfig.cache
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Desafio Projeto Celular DIO\ProjetoCelular\ProjetoCelular\obj\Debug\net9.0\ref\ProjetoCelular.dll
